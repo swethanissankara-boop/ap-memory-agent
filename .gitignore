@@ -1,0 +1,5 @@
+.env
+venv/
+__pycache__/
+.current_bank
+agent_config.yaml

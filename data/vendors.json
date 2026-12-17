@@ -1,0 +1,65 @@
+[
+  {
+    "vendor_id": "V001",
+    "name": "Northwind Packaging Pvt Ltd",
+    "category": "Packaging",
+    "contract_terms": "Net 30",
+    "bank_on_file_last4": "4821"
+  },
+  {
+    "vendor_id": "V002",
+    "name": "Apex Office Supplies",
+    "category": "Office supplies",
+    "contract_terms": "Net 30",
+    "bank_on_file_last4": "7733"
+  },
+  {
+    "vendor_id": "V003",
+    "name": "BlueRiver Logistics",
+    "category": "Logistics",
+    "contract_terms": "Net 15",
+    "bank_on_file_last4": "1190"
+  },
+  {
+    "vendor_id": "V004",
+    "name": "Greenleaf Catering Services",
+    "category": "Catering",
+    "contract_terms": "Net 30",
+    "bank_on_file_last4": "5562"
+  },
+  {
+    "vendor_id": "V005",
+    "name": "Orion Print Works",
+    "category": "Printing",
+    "contract_terms": "Net 30",
+    "bank_on_file_last4": "3308"
+  },
+  {
+    "vendor_id": "V006",
+    "name": "Meridian Consulting LLP",
+    "category": "Consulting",
+    "contract_terms": "Net 45",
+    "bank_on_file_last4": "9014"
+  },
+  {
+    "vendor_id": "V007",
+    "name": "Vertex Cleaning Co",
+    "category": "Facilities",
+    "contract_terms": "Net 30",
+    "bank_on_file_last4": "2276"
+  },
+  {
+    "vendor_id": "V008",
+    "name": "Sterling IT Services",
+    "category": "IT services",
+    "contract_terms": "Net 30",
+    "bank_on_file_last4": "6647"
+  },
+  {
+    "vendor_id": "V009",
+    "name": "Kestrel Safety Equipment",
+    "category": "Safety equipment",
+    "contract_terms": "Net 30",
+    "bank_on_file_last4": "8452"
+  }
+]

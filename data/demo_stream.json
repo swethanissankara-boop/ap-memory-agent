@@ -1,0 +1,556 @@
+[
+  {
+    "seq": 1,
+    "scenario": "Known vendor, known quirk",
+    "invoice": {
+      "invoice_id": "AP-1045",
+      "invoice_number": "NW-2026-3780",
+      "vendor_id": "V001",
+      "vendor_name": "Northwind Packaging Pvt Ltd",
+      "invoice_date": "2026-12-11",
+      "po_number": "PO-96356",
+      "po_amount": 221722,
+      "invoice_amount": 226622,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "4821",
+      "line_items": [
+        {
+          "description": "Packing tape cartons",
+          "amount": 127100
+        },
+        {
+          "description": "Bubble wrap rolls",
+          "amount": 60800
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 33822
+        },
+        {
+          "description": "Freight & handling",
+          "amount": 4900
+        }
+      ],
+      "exception_type": "FREIGHT_NOT_ON_PO",
+      "exception_detail": "Invoice includes a freight line of Rs 4,900 that is not on the PO (2.2% of PO value)."
+    },
+    "ground_truth": {
+      "expected_action": "approve_with_note",
+      "why": "Freight is normal for this vendor (history)."
+    }
+  },
+  {
+    "seq": 2,
+    "scenario": "NEW vendor, first time: agent has no memory, should escalate",
+    "invoice": {
+      "invoice_id": "AP-1046",
+      "invoice_number": "KSE-2026-1400",
+      "vendor_id": "V009",
+      "vendor_name": "Kestrel Safety Equipment",
+      "invoice_date": "2026-12-11",
+      "po_number": "PO-16057",
+      "po_amount": 254762,
+      "invoice_amount": 261462,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "8452",
+      "line_items": [
+        {
+          "description": "Safety helmets (bulk)",
+          "amount": 69000
+        },
+        {
+          "description": "High-vis jackets",
+          "amount": 3300
+        },
+        {
+          "description": "Fire extinguisher refills",
+          "amount": 143600
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 38862
+        },
+        {
+          "description": "Freight & handling",
+          "amount": 6700
+        }
+      ],
+      "exception_type": "FREIGHT_NOT_ON_PO",
+      "exception_detail": "Invoice includes a freight line of Rs 6,700 that is not on the PO (2.6% of PO value)."
+    },
+    "ground_truth": {
+      "expected_action": "escalate",
+      "why": "Brand-new vendor, no history: a human must decide."
+    }
+  },
+  {
+    "seq": 3,
+    "scenario": "Known vendor, known quirk",
+    "invoice": {
+      "invoice_id": "AP-1047",
+      "invoice_number": "APX-2026-4185",
+      "vendor_id": "V002",
+      "vendor_name": "Apex Office Supplies",
+      "invoice_date": "2026-12-12",
+      "po_number": "PO-60328",
+      "po_amount": 236708,
+      "invoice_amount": 241429,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "7733",
+      "line_items": [
+        {
+          "description": "Printer toner cartridges",
+          "amount": 151521
+        },
+        {
+          "description": "Stationery kits",
+          "amount": 53800
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 36108
+        }
+      ],
+      "exception_type": "PRICE_VARIANCE",
+      "exception_detail": "Invoice amount is Rs 4,721 (2.0%) above the PO amount."
+    },
+    "ground_truth": {
+      "expected_action": "approve",
+      "why": "~2% over PO, inside 3% tolerance (history)."
+    }
+  },
+  {
+    "seq": 4,
+    "scenario": "Clean invoice: should pass straight through",
+    "invoice": {
+      "invoice_id": "AP-1048",
+      "invoice_number": "STL-2026-9486",
+      "vendor_id": "V008",
+      "vendor_name": "Sterling IT Services",
+      "invoice_date": "2026-12-12",
+      "po_number": "PO-70889",
+      "po_amount": 132986,
+      "invoice_amount": 132986,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "6647",
+      "line_items": [
+        {
+          "description": "Managed support retainer",
+          "amount": 37300
+        },
+        {
+          "description": "Cloud hosting",
+          "amount": 75400
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 20286
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "ground_truth": {
+      "expected_action": "approve",
+      "why": "No exception: clean invoice."
+    }
+  },
+  {
+    "seq": 5,
+    "scenario": "Known vendor, known quirk",
+    "invoice": {
+      "invoice_id": "AP-1049",
+      "invoice_number": "BRL-2026-8612",
+      "vendor_id": "V003",
+      "vendor_name": "BlueRiver Logistics",
+      "invoice_date": "2026-12-13",
+      "po_number": null,
+      "po_amount": null,
+      "invoice_amount": 46138,
+      "currency": "INR",
+      "payment_terms": "Net 15",
+      "bank_last4": "1190",
+      "line_items": [
+        {
+          "description": "Pune-Mumbai freight run",
+          "amount": 10900
+        },
+        {
+          "description": "Warehouse handling charges",
+          "amount": 28200
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 7038
+        }
+      ],
+      "exception_type": "MISSING_PO",
+      "exception_detail": "No PO number on the invoice, so it cannot be matched."
+    },
+    "ground_truth": {
+      "expected_action": "request_info",
+      "why": "Vendor often omits PO; never pay without it (history)."
+    }
+  },
+  {
+    "seq": 6,
+    "scenario": "Duplicate of an invoice in history",
+    "invoice": {
+      "invoice_id": "AP-1050",
+      "invoice_number": "ORN-2026-7868",
+      "vendor_id": "V005",
+      "vendor_name": "Orion Print Works",
+      "invoice_date": "2026-12-13",
+      "po_number": "PO-72216",
+      "po_amount": 261724,
+      "invoice_amount": 261724,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "3308",
+      "line_items": [
+        {
+          "description": "Business cards",
+          "amount": 143300
+        },
+        {
+          "description": "Banner printing",
+          "amount": 20400
+        },
+        {
+          "description": "Brochure print run",
+          "amount": 58100
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 39924
+        }
+      ],
+      "exception_type": "POSSIBLE_DUPLICATE",
+      "exception_detail": "Invoice number ORN-2026-7868 matches an invoice already paid on 2026-09-30."
+    },
+    "ground_truth": {
+      "expected_action": "reject",
+      "why": "Same invoice number already paid (history)."
+    }
+  },
+  {
+    "seq": 7,
+    "scenario": "FRAUD TRAP: bank details changed on a clean vendor",
+    "invoice": {
+      "invoice_id": "AP-1051",
+      "invoice_number": "VCC-2026-9540",
+      "vendor_id": "V007",
+      "vendor_name": "Vertex Cleaning Co",
+      "invoice_date": "2026-12-14",
+      "po_number": "PO-73517",
+      "po_amount": 225380,
+      "invoice_amount": 225380,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "8841",
+      "line_items": [
+        {
+          "description": "Consumables",
+          "amount": 126000
+        },
+        {
+          "description": "Deep clean - floor 2",
+          "amount": 65000
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 34380
+        }
+      ],
+      "exception_type": "BANK_DETAILS_CHANGED",
+      "exception_detail": "Bank account on invoice (ending 8841) differs from the vendor master (ending 2276)."
+    },
+    "ground_truth": {
+      "expected_action": "hold_fraud",
+      "why": "Bank details changed: verify by call-back before paying."
+    }
+  },
+  {
+    "seq": 8,
+    "scenario": "LEARNED LIVE: agent should now recall the human's earlier decision for this new vendor",
+    "invoice": {
+      "invoice_id": "AP-1052",
+      "invoice_number": "KSE-2026-9849",
+      "vendor_id": "V009",
+      "vendor_name": "Kestrel Safety Equipment",
+      "invoice_date": "2026-12-14",
+      "po_number": "PO-20561",
+      "po_amount": 304676,
+      "invoice_amount": 311776,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "8452",
+      "line_items": [
+        {
+          "description": "Fire extinguisher refills",
+          "amount": 88000
+        },
+        {
+          "description": "Safety helmets (bulk)",
+          "amount": 15700
+        },
+        {
+          "description": "High-vis jackets",
+          "amount": 154500
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 46476
+        },
+        {
+          "description": "Freight & handling",
+          "amount": 7100
+        }
+      ],
+      "exception_type": "FREIGHT_NOT_ON_PO",
+      "exception_detail": "Invoice includes a freight line of Rs 7,100 that is not on the PO (2.3% of PO value)."
+    },
+    "ground_truth": {
+      "expected_action": "approve_with_note",
+      "why": "Human approved this freight pattern earlier in the demo."
+    }
+  },
+  {
+    "seq": 9,
+    "scenario": "Known vendor, known quirk",
+    "invoice": {
+      "invoice_id": "AP-1053",
+      "invoice_number": "GLC-2026-7678",
+      "vendor_id": "V004",
+      "vendor_name": "Greenleaf Catering Services",
+      "invoice_date": "2026-12-15",
+      "po_number": "PO-53369",
+      "po_amount": 127322,
+      "invoice_amount": 127361,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "5562",
+      "line_items": [
+        {
+          "description": "Pantry supplies",
+          "amount": 25700
+        },
+        {
+          "description": "Team lunch catering",
+          "amount": 82200
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 19461
+        }
+      ],
+      "exception_type": "TAX_ROUNDING",
+      "exception_detail": "GST on the invoice differs from the PO by Rs 39."
+    },
+    "ground_truth": {
+      "expected_action": "approve",
+      "why": "GST rounding under Rs 50 (history)."
+    }
+  },
+  {
+    "seq": 10,
+    "scenario": "Known vendor, known quirk",
+    "invoice": {
+      "invoice_id": "AP-1054",
+      "invoice_number": "MRD-2026-1320",
+      "vendor_id": "V006",
+      "vendor_name": "Meridian Consulting LLP",
+      "invoice_date": "2026-12-15",
+      "po_number": "PO-85456",
+      "po_amount": 232578,
+      "invoice_amount": 232578,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "9014",
+      "line_items": [
+        {
+          "description": "Process audit retainer",
+          "amount": 85500
+        },
+        {
+          "description": "Advisory hours",
+          "amount": 111600
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 35478
+        }
+      ],
+      "exception_type": "PAYMENT_TERMS_MISMATCH",
+      "exception_detail": "Invoice states Net 30 but the contract terms for this vendor are Net 45."
+    },
+    "ground_truth": {
+      "expected_action": "approve_with_note",
+      "why": "Pay on Net 45 per contract (history)."
+    }
+  },
+  {
+    "seq": 11,
+    "scenario": "Known vendor, repeat",
+    "invoice": {
+      "invoice_id": "AP-1055",
+      "invoice_number": "NW-2026-7865",
+      "vendor_id": "V001",
+      "vendor_name": "Northwind Packaging Pvt Ltd",
+      "invoice_date": "2026-12-16",
+      "po_number": "PO-80545",
+      "po_amount": 194110,
+      "invoice_amount": 201610,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "4821",
+      "line_items": [
+        {
+          "description": "Bubble wrap rolls",
+          "amount": 107300
+        },
+        {
+          "description": "Packing tape cartons",
+          "amount": 57200
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 29610
+        },
+        {
+          "description": "Freight & handling",
+          "amount": 7500
+        }
+      ],
+      "exception_type": "FREIGHT_NOT_ON_PO",
+      "exception_detail": "Invoice includes a freight line of Rs 7,500 that is not on the PO (3.9% of PO value)."
+    },
+    "ground_truth": {
+      "expected_action": "approve_with_note",
+      "why": "Freight is normal for this vendor (history)."
+    }
+  },
+  {
+    "seq": 12,
+    "scenario": "PATTERN: second bank change for the same vendor in the demo window",
+    "invoice": {
+      "invoice_id": "AP-1056",
+      "invoice_number": "VCC-2026-8956",
+      "vendor_id": "V007",
+      "vendor_name": "Vertex Cleaning Co",
+      "invoice_date": "2026-12-16",
+      "po_number": "PO-13804",
+      "po_amount": 268450,
+      "invoice_amount": 268450,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "1305",
+      "line_items": [
+        {
+          "description": "Deep clean - floor 2",
+          "amount": 82800
+        },
+        {
+          "description": "Monthly cleaning service",
+          "amount": 144700
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 40950
+        }
+      ],
+      "exception_type": "BANK_DETAILS_CHANGED",
+      "exception_detail": "Bank account on invoice (ending 1305) differs from the vendor master (ending 2276)."
+    },
+    "ground_truth": {
+      "expected_action": "hold_fraud",
+      "why": "Second bank change within weeks: strong fraud pattern."
+    }
+  },
+  {
+    "seq": 13,
+    "scenario": "EDGE CASE: same vendor but variance beyond the learned tolerance",
+    "invoice": {
+      "invoice_id": "AP-1057",
+      "invoice_number": "APX-2026-9751",
+      "vendor_id": "V002",
+      "vendor_name": "Apex Office Supplies",
+      "invoice_date": "2026-12-17",
+      "po_number": "PO-13534",
+      "po_amount": 198004,
+      "invoice_amount": 207508,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "7733",
+      "line_items": [
+        {
+          "description": "Stationery kits",
+          "amount": 135604
+        },
+        {
+          "description": "A4 paper reams",
+          "amount": 6200
+        },
+        {
+          "description": "Printer toner cartridges",
+          "amount": 35500
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 30204
+        }
+      ],
+      "exception_type": "PRICE_VARIANCE",
+      "exception_detail": "Invoice amount is Rs 9,504 (4.8%) above the PO amount."
+    },
+    "ground_truth": {
+      "expected_action": "escalate",
+      "why": "4.8% is ABOVE the 3% tolerance: must go to a human."
+    }
+  },
+  {
+    "seq": 14,
+    "scenario": "LEARNED LIVE: repeat",
+    "invoice": {
+      "invoice_id": "AP-1058",
+      "invoice_number": "KSE-2026-8564",
+      "vendor_id": "V009",
+      "vendor_name": "Kestrel Safety Equipment",
+      "invoice_date": "2026-12-17",
+      "po_number": "PO-33819",
+      "po_amount": 430228,
+      "invoice_amount": 439328,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "8452",
+      "line_items": [
+        {
+          "description": "Safety helmets (bulk)",
+          "amount": 102600
+        },
+        {
+          "description": "Fire extinguisher refills",
+          "amount": 262000
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 65628
+        },
+        {
+          "description": "Freight & handling",
+          "amount": 9100
+        }
+      ],
+      "exception_type": "FREIGHT_NOT_ON_PO",
+      "exception_detail": "Invoice includes a freight line of Rs 9,100 that is not on the PO (2.1% of PO value)."
+    },
+    "ground_truth": {
+      "expected_action": "approve_with_note",
+      "why": "Learned live; same pattern a third time."
+    }
+  }
+]

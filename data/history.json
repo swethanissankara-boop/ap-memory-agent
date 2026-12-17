@@ -1,0 +1,1778 @@
+[
+  {
+    "invoice": {
+      "invoice_id": "AP-1036",
+      "invoice_number": "VCC-2026-7267",
+      "vendor_id": "V007",
+      "vendor_name": "Vertex Cleaning Co",
+      "invoice_date": "2026-09-18",
+      "po_number": "PO-15075",
+      "po_amount": 104076,
+      "invoice_amount": 104076,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "2276",
+      "line_items": [
+        {
+          "description": "Deep clean - floor 2",
+          "amount": 26100
+        },
+        {
+          "description": "Monthly cleaning service",
+          "amount": 28700
+        },
+        {
+          "description": "Consumables",
+          "amount": 33400
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 15876
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-09-19",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1023",
+      "invoice_number": "GLC-2026-8811",
+      "vendor_id": "V004",
+      "vendor_name": "Greenleaf Catering Services",
+      "invoice_date": "2026-09-22",
+      "po_number": "PO-75909",
+      "po_amount": 283318,
+      "invoice_amount": 283318,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "5562",
+      "line_items": [
+        {
+          "description": "Pantry supplies",
+          "amount": 56300
+        },
+        {
+          "description": "Event refreshments",
+          "amount": 183800
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 43218
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-09-23",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1033",
+      "invoice_number": "MRD-2026-3426",
+      "vendor_id": "V006",
+      "vendor_name": "Meridian Consulting LLP",
+      "invoice_date": "2026-09-24",
+      "po_number": "PO-66333",
+      "po_amount": 447338,
+      "invoice_amount": 447338,
+      "currency": "INR",
+      "payment_terms": "Net 45",
+      "bank_last4": "9014",
+      "line_items": [
+        {
+          "description": "Workshop facilitation",
+          "amount": 265700
+        },
+        {
+          "description": "Process audit retainer",
+          "amount": 113400
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 68238
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-09-25",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1002",
+      "invoice_number": "NW-2026-9928",
+      "vendor_id": "V001",
+      "vendor_name": "Northwind Packaging Pvt Ltd",
+      "invoice_date": "2026-09-26",
+      "po_number": "PO-64987",
+      "po_amount": 121658,
+      "invoice_amount": 124758,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "4821",
+      "line_items": [
+        {
+          "description": "Packing tape cartons",
+          "amount": 64900
+        },
+        {
+          "description": "Corrugated boxes (bulk)",
+          "amount": 38200
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 18558
+        },
+        {
+          "description": "Freight & handling",
+          "amount": 3100
+        }
+      ],
+      "exception_type": "FREIGHT_NOT_ON_PO",
+      "exception_detail": "Invoice includes a freight line of Rs 3,100 that is not on the PO (2.5% of PO value)."
+    },
+    "resolution": {
+      "action": "approve_with_note",
+      "approver": "Priya Nair",
+      "note": "Separate freight line is normal for this vendor. Approve and pay. Flag only if freight exceeds 5% of PO.",
+      "resolved_on": "2026-09-27",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1019",
+      "invoice_number": "GLC-2026-2612",
+      "vendor_id": "V004",
+      "vendor_name": "Greenleaf Catering Services",
+      "invoice_date": "2026-09-27",
+      "po_number": "PO-17944",
+      "po_amount": 67024,
+      "invoice_amount": 67054,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "5562",
+      "line_items": [
+        {
+          "description": "Event refreshments",
+          "amount": 27300
+        },
+        {
+          "description": "Pantry supplies",
+          "amount": 8900
+        },
+        {
+          "description": "Team lunch catering",
+          "amount": 20600
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 10254
+        }
+      ],
+      "exception_type": "TAX_ROUNDING",
+      "exception_detail": "GST on the invoice differs from the PO by Rs 30."
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "Vikram Shah",
+      "note": "Tiny GST rounding gap (< Rs 50). Approve and write off the difference.",
+      "resolved_on": "2026-09-28",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1030",
+      "invoice_number": "MRD-2026-6617",
+      "vendor_id": "V006",
+      "vendor_name": "Meridian Consulting LLP",
+      "invoice_date": "2026-09-28",
+      "po_number": "PO-36685",
+      "po_amount": 356478,
+      "invoice_amount": 356478,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "9014",
+      "line_items": [
+        {
+          "description": "Advisory hours",
+          "amount": 170100
+        },
+        {
+          "description": "Workshop facilitation",
+          "amount": 132000
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 54378
+        }
+      ],
+      "exception_type": "PAYMENT_TERMS_MISMATCH",
+      "exception_detail": "Invoice states Net 30 but the contract terms for this vendor are Net 45."
+    },
+    "resolution": {
+      "action": "approve_with_note",
+      "approver": "Priya Nair",
+      "note": "Vendor keeps printing Net 30 by mistake. Contract is Net 45 - pay on Net 45.",
+      "resolved_on": "2026-10-01",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1025",
+      "invoice_number": "ORN-2026-7868",
+      "vendor_id": "V005",
+      "vendor_name": "Orion Print Works",
+      "invoice_date": "2026-09-30",
+      "po_number": "PO-96163",
+      "po_amount": 445804,
+      "invoice_amount": 445804,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "3308",
+      "line_items": [
+        {
+          "description": "Banner printing",
+          "amount": 216000
+        },
+        {
+          "description": "Brochure print run",
+          "amount": 161800
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 68004
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-10-01",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1034",
+      "invoice_number": "MRD-2026-6794",
+      "vendor_id": "V006",
+      "vendor_name": "Meridian Consulting LLP",
+      "invoice_date": "2026-10-01",
+      "po_number": "PO-83385",
+      "po_amount": 42362,
+      "invoice_amount": 42362,
+      "currency": "INR",
+      "payment_terms": "Net 45",
+      "bank_last4": "9014",
+      "line_items": [
+        {
+          "description": "Process audit retainer",
+          "amount": 21500
+        },
+        {
+          "description": "Advisory hours",
+          "amount": 300
+        },
+        {
+          "description": "Workshop facilitation",
+          "amount": 14100
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 6462
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-10-02",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1003",
+      "invoice_number": "NW-2026-2519",
+      "vendor_id": "V001",
+      "vendor_name": "Northwind Packaging Pvt Ltd",
+      "invoice_date": "2026-10-05",
+      "po_number": "PO-59797",
+      "po_amount": 336654,
+      "invoice_amount": 344154,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "4821",
+      "line_items": [
+        {
+          "description": "Bubble wrap rolls",
+          "amount": 114700
+        },
+        {
+          "description": "Corrugated boxes (bulk)",
+          "amount": 106200
+        },
+        {
+          "description": "Packing tape cartons",
+          "amount": 64400
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 51354
+        },
+        {
+          "description": "Freight & handling",
+          "amount": 7500
+        }
+      ],
+      "exception_type": "FREIGHT_NOT_ON_PO",
+      "exception_detail": "Invoice includes a freight line of Rs 7,500 that is not on the PO (2.2% of PO value)."
+    },
+    "resolution": {
+      "action": "approve_with_note",
+      "approver": "Priya Nair",
+      "note": "Separate freight line is normal for this vendor. Approve and pay. Flag only if freight exceeds 5% of PO.",
+      "resolved_on": "2026-10-08",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1022",
+      "invoice_number": "GLC-2026-8973",
+      "vendor_id": "V004",
+      "vendor_name": "Greenleaf Catering Services",
+      "invoice_date": "2026-10-06",
+      "po_number": "PO-30289",
+      "po_amount": 193520,
+      "invoice_amount": 193537,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "5562",
+      "line_items": [
+        {
+          "description": "Event refreshments",
+          "amount": 74400
+        },
+        {
+          "description": "Pantry supplies",
+          "amount": 52600
+        },
+        {
+          "description": "Team lunch catering",
+          "amount": 37000
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 29537
+        }
+      ],
+      "exception_type": "TAX_ROUNDING",
+      "exception_detail": "GST on the invoice differs from the PO by Rs 17."
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "Vikram Shah",
+      "note": "Tiny GST rounding gap (< Rs 50). Approve and write off the difference.",
+      "resolved_on": "2026-10-07",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1012",
+      "invoice_number": "APX-2026-9317",
+      "vendor_id": "V002",
+      "vendor_name": "Apex Office Supplies",
+      "invoice_date": "2026-10-07",
+      "po_number": "PO-89818",
+      "po_amount": 251222,
+      "invoice_amount": 251222,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "7733",
+      "line_items": [
+        {
+          "description": "Stationery kits",
+          "amount": 150100
+        },
+        {
+          "description": "Printer toner cartridges",
+          "amount": 62800
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 38322
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-10-08",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1044",
+      "invoice_number": "STL-2026-6279",
+      "vendor_id": "V008",
+      "vendor_name": "Sterling IT Services",
+      "invoice_date": "2026-10-07",
+      "po_number": "PO-70946",
+      "po_amount": 299602,
+      "invoice_amount": 299602,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "6647",
+      "line_items": [
+        {
+          "description": "Cloud hosting",
+          "amount": 94500
+        },
+        {
+          "description": "Managed support retainer",
+          "amount": 21800
+        },
+        {
+          "description": "Laptop maintenance",
+          "amount": 137600
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 45702
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-10-08",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1013",
+      "invoice_number": "BRL-2026-9005",
+      "vendor_id": "V003",
+      "vendor_name": "BlueRiver Logistics",
+      "invoice_date": "2026-10-10",
+      "po_number": null,
+      "po_amount": null,
+      "invoice_amount": 92158,
+      "currency": "INR",
+      "payment_terms": "Net 15",
+      "bank_last4": "1190",
+      "line_items": [
+        {
+          "description": "Last-mile delivery batch",
+          "amount": 43700
+        },
+        {
+          "description": "Pune-Mumbai freight run",
+          "amount": 34400
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 14058
+        }
+      ],
+      "exception_type": "MISSING_PO",
+      "exception_detail": "No PO number on the invoice, so it cannot be matched."
+    },
+    "resolution": {
+      "action": "request_info",
+      "approver": "Rahul Mehta",
+      "note": "Vendor keeps omitting the PO number. Do not pay without it - requested PO reference from vendor.",
+      "resolved_on": "2026-10-12",
+      "outcome": "awaiting_vendor"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1017",
+      "invoice_number": "BRL-2026-6413",
+      "vendor_id": "V003",
+      "vendor_name": "BlueRiver Logistics",
+      "invoice_date": "2026-10-13",
+      "po_number": "PO-19287",
+      "po_amount": 26786,
+      "invoice_amount": 26786,
+      "currency": "INR",
+      "payment_terms": "Net 15",
+      "bank_last4": "1190",
+      "line_items": [
+        {
+          "description": "Pune-Mumbai freight run",
+          "amount": 16900
+        },
+        {
+          "description": "Last-mile delivery batch",
+          "amount": 5800
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 4086
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-10-14",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1020",
+      "invoice_number": "GLC-2026-2235",
+      "vendor_id": "V004",
+      "vendor_name": "Greenleaf Catering Services",
+      "invoice_date": "2026-10-16",
+      "po_number": "PO-68082",
+      "po_amount": 109504,
+      "invoice_amount": 109544,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "5562",
+      "line_items": [
+        {
+          "description": "Team lunch catering",
+          "amount": 32500
+        },
+        {
+          "description": "Event refreshments",
+          "amount": 1600
+        },
+        {
+          "description": "Pantry supplies",
+          "amount": 58700
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 16744
+        }
+      ],
+      "exception_type": "TAX_ROUNDING",
+      "exception_detail": "GST on the invoice differs from the PO by Rs 40."
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "Vikram Shah",
+      "note": "GST rounding difference under Rs 50. Written off per policy. Approved.",
+      "resolved_on": "2026-10-17",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1004",
+      "invoice_number": "NW-2026-6925",
+      "vendor_id": "V001",
+      "vendor_name": "Northwind Packaging Pvt Ltd",
+      "invoice_date": "2026-10-18",
+      "po_number": "PO-85674",
+      "po_amount": 385506,
+      "invoice_amount": 395106,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "4821",
+      "line_items": [
+        {
+          "description": "Packing tape cartons",
+          "amount": 80800
+        },
+        {
+          "description": "Corrugated boxes (bulk)",
+          "amount": 42000
+        },
+        {
+          "description": "Bubble wrap rolls",
+          "amount": 203900
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 58806
+        },
+        {
+          "description": "Freight & handling",
+          "amount": 9600
+        }
+      ],
+      "exception_type": "FREIGHT_NOT_ON_PO",
+      "exception_detail": "Invoice includes a freight line of Rs 9,600 that is not on the PO (2.5% of PO value)."
+    },
+    "resolution": {
+      "action": "approve_with_note",
+      "approver": "Priya Nair",
+      "note": "Freight is billed separately by this vendor as per contract. Approved; freight up to 5% of PO value is acceptable.",
+      "resolved_on": "2026-10-19",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1007",
+      "invoice_number": "APX-2026-1916",
+      "vendor_id": "V002",
+      "vendor_name": "Apex Office Supplies",
+      "invoice_date": "2026-10-19",
+      "po_number": "PO-40021",
+      "po_amount": 467280,
+      "invoice_amount": 478129,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "7733",
+      "line_items": [
+        {
+          "description": "Stationery kits",
+          "amount": 290349
+        },
+        {
+          "description": "Printer toner cartridges",
+          "amount": 116500
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 71280
+        }
+      ],
+      "exception_type": "PRICE_VARIANCE",
+      "exception_detail": "Invoice amount is Rs 10,849 (2.3%) above the PO amount."
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "Priya Nair",
+      "note": "Small price drift (~2%), under 3% tolerance. Approve. Escalate to me only if above 3%.",
+      "resolved_on": "2026-10-21",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1008",
+      "invoice_number": "APX-2026-3340",
+      "vendor_id": "V002",
+      "vendor_name": "Apex Office Supplies",
+      "invoice_date": "2026-10-19",
+      "po_number": "PO-44718",
+      "po_amount": 53336,
+      "invoice_amount": 54211,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "7733",
+      "line_items": [
+        {
+          "description": "A4 paper reams",
+          "amount": 27375
+        },
+        {
+          "description": "Printer toner cartridges",
+          "amount": 6600
+        },
+        {
+          "description": "Stationery kits",
+          "amount": 12100
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 8136
+        }
+      ],
+      "exception_type": "PRICE_VARIANCE",
+      "exception_detail": "Invoice amount is Rs 875 (1.6%) above the PO amount."
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "Priya Nair",
+      "note": "Small price drift (~2%), under 3% tolerance. Approve. Escalate to me only if above 3%.",
+      "resolved_on": "2026-10-22",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1038",
+      "invoice_number": "VCC-2026-5279",
+      "vendor_id": "V007",
+      "vendor_name": "Vertex Cleaning Co",
+      "invoice_date": "2026-10-20",
+      "po_number": "PO-33405",
+      "po_amount": 411230,
+      "invoice_amount": 411230,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "2276",
+      "line_items": [
+        {
+          "description": "Deep clean - floor 2",
+          "amount": 93800
+        },
+        {
+          "description": "Consumables",
+          "amount": 172300
+        },
+        {
+          "description": "Monthly cleaning service",
+          "amount": 82400
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 62730
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-10-21",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1014",
+      "invoice_number": "BRL-2026-8962",
+      "vendor_id": "V003",
+      "vendor_name": "BlueRiver Logistics",
+      "invoice_date": "2026-10-24",
+      "po_number": null,
+      "po_amount": null,
+      "invoice_amount": 130980,
+      "currency": "INR",
+      "payment_terms": "Net 15",
+      "bank_last4": "1190",
+      "line_items": [
+        {
+          "description": "Last-mile delivery batch",
+          "amount": 27900
+        },
+        {
+          "description": "Pune-Mumbai freight run",
+          "amount": 83100
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 19980
+        }
+      ],
+      "exception_type": "MISSING_PO",
+      "exception_detail": "No PO number on the invoice, so it cannot be matched."
+    },
+    "resolution": {
+      "action": "request_info",
+      "approver": "Rahul Mehta",
+      "note": "Vendor keeps omitting the PO number. Do not pay without it - requested PO reference from vendor.",
+      "resolved_on": "2026-10-25",
+      "outcome": "awaiting_vendor"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1027",
+      "invoice_number": "ORN-2026-2638",
+      "vendor_id": "V005",
+      "vendor_name": "Orion Print Works",
+      "invoice_date": "2026-10-25",
+      "po_number": "PO-19602",
+      "po_amount": 440140,
+      "invoice_amount": 440140,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "3308",
+      "line_items": [
+        {
+          "description": "Brochure print run",
+          "amount": 213600
+        },
+        {
+          "description": "Business cards",
+          "amount": 159400
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 67140
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-10-26",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1042",
+      "invoice_number": "STL-2026-7691",
+      "vendor_id": "V008",
+      "vendor_name": "Sterling IT Services",
+      "invoice_date": "2026-10-25",
+      "po_number": "PO-52753",
+      "po_amount": 321078,
+      "invoice_amount": 321078,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "6647",
+      "line_items": [
+        {
+          "description": "Laptop maintenance",
+          "amount": 137200
+        },
+        {
+          "description": "Cloud hosting",
+          "amount": 134900
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 48978
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-10-26",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1011",
+      "invoice_number": "APX-2026-5315",
+      "vendor_id": "V002",
+      "vendor_name": "Apex Office Supplies",
+      "invoice_date": "2026-10-28",
+      "po_number": "PO-75612",
+      "po_amount": 73632,
+      "invoice_amount": 73632,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "7733",
+      "line_items": [
+        {
+          "description": "A4 paper reams",
+          "amount": 45300
+        },
+        {
+          "description": "Printer toner cartridges",
+          "amount": 2900
+        },
+        {
+          "description": "Stationery kits",
+          "amount": 14200
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 11232
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-10-29",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1006",
+      "invoice_number": "NW-2026-8573",
+      "vendor_id": "V001",
+      "vendor_name": "Northwind Packaging Pvt Ltd",
+      "invoice_date": "2026-11-01",
+      "po_number": "PO-59735",
+      "po_amount": 182900,
+      "invoice_amount": 182900,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "4821",
+      "line_items": [
+        {
+          "description": "Packing tape cartons",
+          "amount": 53800
+        },
+        {
+          "description": "Corrugated boxes (bulk)",
+          "amount": 26900
+        },
+        {
+          "description": "Bubble wrap rolls",
+          "amount": 74300
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 27900
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-11-02",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1043",
+      "invoice_number": "STL-2026-7211",
+      "vendor_id": "V008",
+      "vendor_name": "Sterling IT Services",
+      "invoice_date": "2026-11-05",
+      "po_number": "PO-98777",
+      "po_amount": 336182,
+      "invoice_amount": 336182,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "6647",
+      "line_items": [
+        {
+          "description": "Managed support retainer",
+          "amount": 170600
+        },
+        {
+          "description": "Cloud hosting",
+          "amount": 114300
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 51282
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-11-06",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1035",
+      "invoice_number": "VCC-2026-3900",
+      "vendor_id": "V007",
+      "vendor_name": "Vertex Cleaning Co",
+      "invoice_date": "2026-11-06",
+      "po_number": "PO-64040",
+      "po_amount": 460318,
+      "invoice_amount": 460318,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "2276",
+      "line_items": [
+        {
+          "description": "Monthly cleaning service",
+          "amount": 306500
+        },
+        {
+          "description": "Consumables",
+          "amount": 83600
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 70218
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-11-07",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1010",
+      "invoice_number": "APX-2026-1188",
+      "vendor_id": "V002",
+      "vendor_name": "Apex Office Supplies",
+      "invoice_date": "2026-11-08",
+      "po_number": "PO-99166",
+      "po_amount": 290988,
+      "invoice_amount": 297450,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "7733",
+      "line_items": [
+        {
+          "description": "Printer toner cartridges",
+          "amount": 183162
+        },
+        {
+          "description": "Stationery kits",
+          "amount": 16300
+        },
+        {
+          "description": "A4 paper reams",
+          "amount": 53600
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 44388
+        }
+      ],
+      "exception_type": "PRICE_VARIANCE",
+      "exception_detail": "Invoice amount is Rs 6,462 (2.2%) above the PO amount."
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "Priya Nair",
+      "note": "Small price drift (~2%), under 3% tolerance. Approve. Escalate to me only if above 3%.",
+      "resolved_on": "2026-11-11",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1037",
+      "invoice_number": "VCC-2026-7528",
+      "vendor_id": "V007",
+      "vendor_name": "Vertex Cleaning Co",
+      "invoice_date": "2026-11-14",
+      "po_number": "PO-53025",
+      "po_amount": 123310,
+      "invoice_amount": 123310,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "2276",
+      "line_items": [
+        {
+          "description": "Deep clean - floor 2",
+          "amount": 34900
+        },
+        {
+          "description": "Consumables",
+          "amount": 27400
+        },
+        {
+          "description": "Monthly cleaning service",
+          "amount": 42200
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 18810
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-11-15",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1031",
+      "invoice_number": "MRD-2026-1722",
+      "vendor_id": "V006",
+      "vendor_name": "Meridian Consulting LLP",
+      "invoice_date": "2026-11-16",
+      "po_number": "PO-10464",
+      "po_amount": 136172,
+      "invoice_amount": 136172,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "9014",
+      "line_items": [
+        {
+          "description": "Process audit retainer",
+          "amount": 80500
+        },
+        {
+          "description": "Advisory hours",
+          "amount": 34900
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 20772
+        }
+      ],
+      "exception_type": "PAYMENT_TERMS_MISMATCH",
+      "exception_detail": "Invoice states Net 30 but the contract terms for this vendor are Net 45."
+    },
+    "resolution": {
+      "action": "approve_with_note",
+      "approver": "Priya Nair",
+      "note": "Vendor keeps printing Net 30 by mistake. Contract is Net 45 - pay on Net 45.",
+      "resolved_on": "2026-11-17",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1018",
+      "invoice_number": "BRL-2026-7669",
+      "vendor_id": "V003",
+      "vendor_name": "BlueRiver Logistics",
+      "invoice_date": "2026-11-19",
+      "po_number": "PO-34957",
+      "po_amount": 130272,
+      "invoice_amount": 130272,
+      "currency": "INR",
+      "payment_terms": "Net 15",
+      "bank_last4": "1190",
+      "line_items": [
+        {
+          "description": "Pune-Mumbai freight run",
+          "amount": 38200
+        },
+        {
+          "description": "Last-mile delivery batch",
+          "amount": 15200
+        },
+        {
+          "description": "Warehouse handling charges",
+          "amount": 57000
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 19872
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-11-20",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1040",
+      "invoice_number": "STL-2026-1027",
+      "vendor_id": "V008",
+      "vendor_name": "Sterling IT Services",
+      "invoice_date": "2026-11-19",
+      "po_number": "PO-78146",
+      "po_amount": 75402,
+      "invoice_amount": 75402,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "6647",
+      "line_items": [
+        {
+          "description": "Cloud hosting",
+          "amount": 40000
+        },
+        {
+          "description": "Managed support retainer",
+          "amount": 23900
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 11502
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-11-20",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1024",
+      "invoice_number": "GLC-2026-4853",
+      "vendor_id": "V004",
+      "vendor_name": "Greenleaf Catering Services",
+      "invoice_date": "2026-11-21",
+      "po_number": "PO-62923",
+      "po_amount": 94164,
+      "invoice_amount": 94164,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "5562",
+      "line_items": [
+        {
+          "description": "Team lunch catering",
+          "amount": 44500
+        },
+        {
+          "description": "Pantry supplies",
+          "amount": 35300
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 14364
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-11-22",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1028",
+      "invoice_number": "ORN-2026-3584",
+      "vendor_id": "V005",
+      "vendor_name": "Orion Print Works",
+      "invoice_date": "2026-11-22",
+      "po_number": "PO-67433",
+      "po_amount": 119180,
+      "invoice_amount": 119180,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "3308",
+      "line_items": [
+        {
+          "description": "Brochure print run",
+          "amount": 42600
+        },
+        {
+          "description": "Business cards",
+          "amount": 30900
+        },
+        {
+          "description": "Banner printing",
+          "amount": 27500
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 18180
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-11-23",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1041",
+      "invoice_number": "STL-2026-6409",
+      "vendor_id": "V008",
+      "vendor_name": "Sterling IT Services",
+      "invoice_date": "2026-11-22",
+      "po_number": "PO-91678",
+      "po_amount": 331580,
+      "invoice_amount": 331580,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "6647",
+      "line_items": [
+        {
+          "description": "Cloud hosting",
+          "amount": 68000
+        },
+        {
+          "description": "Laptop maintenance",
+          "amount": 213000
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 50580
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-11-23",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1029",
+      "invoice_number": "MRD-2026-2697",
+      "vendor_id": "V006",
+      "vendor_name": "Meridian Consulting LLP",
+      "invoice_date": "2026-11-23",
+      "po_number": "PO-27601",
+      "po_amount": 339014,
+      "invoice_amount": 339014,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "9014",
+      "line_items": [
+        {
+          "description": "Workshop facilitation",
+          "amount": 218100
+        },
+        {
+          "description": "Advisory hours",
+          "amount": 69200
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 51714
+        }
+      ],
+      "exception_type": "PAYMENT_TERMS_MISMATCH",
+      "exception_detail": "Invoice states Net 30 but the contract terms for this vendor are Net 45."
+    },
+    "resolution": {
+      "action": "approve_with_note",
+      "approver": "Priya Nair",
+      "note": "Vendor keeps printing Net 30 by mistake. Contract is Net 45 - pay on Net 45.",
+      "resolved_on": "2026-11-24",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1009",
+      "invoice_number": "APX-2026-1771",
+      "vendor_id": "V002",
+      "vendor_name": "Apex Office Supplies",
+      "invoice_date": "2026-11-28",
+      "po_number": "PO-24371",
+      "po_amount": 215704,
+      "invoice_amount": 219269,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "7733",
+      "line_items": [
+        {
+          "description": "Printer toner cartridges",
+          "amount": 50065
+        },
+        {
+          "description": "A4 paper reams",
+          "amount": 45900
+        },
+        {
+          "description": "Stationery kits",
+          "amount": 90400
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 32904
+        }
+      ],
+      "exception_type": "PRICE_VARIANCE",
+      "exception_detail": "Invoice amount is Rs 3,565 (1.7%) above the PO amount."
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "Priya Nair",
+      "note": "Variance is within our 3% tolerance. This vendor routinely invoices about 2% over PO. Approved.",
+      "resolved_on": "2026-12-01",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1039",
+      "invoice_number": "VCC-2026-8149",
+      "vendor_id": "V007",
+      "vendor_name": "Vertex Cleaning Co",
+      "invoice_date": "2026-11-28",
+      "po_number": "PO-89457",
+      "po_amount": 455244,
+      "invoice_amount": 455244,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "2276",
+      "line_items": [
+        {
+          "description": "Monthly cleaning service",
+          "amount": 157200
+        },
+        {
+          "description": "Consumables",
+          "amount": 102000
+        },
+        {
+          "description": "Deep clean - floor 2",
+          "amount": 126600
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 69444
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-11-29",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1026",
+      "invoice_number": "ORN-2026-7868",
+      "vendor_id": "V005",
+      "vendor_name": "Orion Print Works",
+      "invoice_date": "2026-12-01",
+      "po_number": "PO-98039",
+      "po_amount": 277064,
+      "invoice_amount": 277064,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "3308",
+      "line_items": [
+        {
+          "description": "Business cards",
+          "amount": 80600
+        },
+        {
+          "description": "Brochure print run",
+          "amount": 22100
+        },
+        {
+          "description": "Banner printing",
+          "amount": 132100
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 42264
+        }
+      ],
+      "exception_type": "POSSIBLE_DUPLICATE",
+      "exception_detail": "Invoice number ORN-2026-7868 matches an invoice already paid on 2026-09-30."
+    },
+    "resolution": {
+      "action": "reject",
+      "approver": "Vikram Shah",
+      "note": "Already paid earlier, same invoice number. Reject as duplicate; vendor tends to resend old invoices.",
+      "resolved_on": "2026-12-03",
+      "outcome": "rejected"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1001",
+      "invoice_number": "NW-2026-9935",
+      "vendor_id": "V001",
+      "vendor_name": "Northwind Packaging Pvt Ltd",
+      "invoice_date": "2026-12-05",
+      "po_number": "PO-21395",
+      "po_amount": 73514,
+      "invoice_amount": 76114,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "4821",
+      "line_items": [
+        {
+          "description": "Corrugated boxes (bulk)",
+          "amount": 37800
+        },
+        {
+          "description": "Packing tape cartons",
+          "amount": 2200
+        },
+        {
+          "description": "Bubble wrap rolls",
+          "amount": 22300
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 11214
+        },
+        {
+          "description": "Freight & handling",
+          "amount": 2600
+        }
+      ],
+      "exception_type": "FREIGHT_NOT_ON_PO",
+      "exception_detail": "Invoice includes a freight line of Rs 2,600 that is not on the PO (3.5% of PO value)."
+    },
+    "resolution": {
+      "action": "approve_with_note",
+      "approver": "Priya Nair",
+      "note": "Freight is billed separately by this vendor as per contract. Approved; freight up to 5% of PO value is acceptable.",
+      "resolved_on": "2026-12-06",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1032",
+      "invoice_number": "MRD-2026-8007",
+      "vendor_id": "V006",
+      "vendor_name": "Meridian Consulting LLP",
+      "invoice_date": "2026-12-05",
+      "po_number": "PO-83519",
+      "po_amount": 462914,
+      "invoice_amount": 462914,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "9014",
+      "line_items": [
+        {
+          "description": "Workshop facilitation",
+          "amount": 208300
+        },
+        {
+          "description": "Advisory hours",
+          "amount": 184000
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 70614
+        }
+      ],
+      "exception_type": "PAYMENT_TERMS_MISMATCH",
+      "exception_detail": "Invoice states Net 30 but the contract terms for this vendor are Net 45."
+    },
+    "resolution": {
+      "action": "approve_with_note",
+      "approver": "Priya Nair",
+      "note": "Invoice says Net 30 but the contract is Net 45. Approved; schedule payment on Net 45, not Net 30.",
+      "resolved_on": "2026-12-06",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1021",
+      "invoice_number": "GLC-2026-8956",
+      "vendor_id": "V004",
+      "vendor_name": "Greenleaf Catering Services",
+      "invoice_date": "2026-12-07",
+      "po_number": "PO-73092",
+      "po_amount": 471646,
+      "invoice_amount": 471664,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "5562",
+      "line_items": [
+        {
+          "description": "Team lunch catering",
+          "amount": 119800
+        },
+        {
+          "description": "Pantry supplies",
+          "amount": 279900
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 71964
+        }
+      ],
+      "exception_type": "TAX_ROUNDING",
+      "exception_detail": "GST on the invoice differs from the PO by Rs 18."
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "Vikram Shah",
+      "note": "Tiny GST rounding gap (< Rs 50). Approve and write off the difference.",
+      "resolved_on": "2026-12-08",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1005",
+      "invoice_number": "NW-2026-6977",
+      "vendor_id": "V001",
+      "vendor_name": "Northwind Packaging Pvt Ltd",
+      "invoice_date": "2026-12-08",
+      "po_number": "PO-31319",
+      "po_amount": 125788,
+      "invoice_amount": 125788,
+      "currency": "INR",
+      "payment_terms": "Net 30",
+      "bank_last4": "4821",
+      "line_items": [
+        {
+          "description": "Corrugated boxes (bulk)",
+          "amount": 45600
+        },
+        {
+          "description": "Packing tape cartons",
+          "amount": 4700
+        },
+        {
+          "description": "Bubble wrap rolls",
+          "amount": 56300
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 19188
+        }
+      ],
+      "exception_type": null,
+      "exception_detail": null
+    },
+    "resolution": {
+      "action": "approve",
+      "approver": "System (auto-matched)",
+      "note": "3-way match passed.",
+      "resolved_on": "2026-12-09",
+      "outcome": "paid"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1015",
+      "invoice_number": "BRL-2026-9835",
+      "vendor_id": "V003",
+      "vendor_name": "BlueRiver Logistics",
+      "invoice_date": "2026-12-08",
+      "po_number": null,
+      "po_amount": null,
+      "invoice_amount": 236708,
+      "currency": "INR",
+      "payment_terms": "Net 15",
+      "bank_last4": "1190",
+      "line_items": [
+        {
+          "description": "Warehouse handling charges",
+          "amount": 156200
+        },
+        {
+          "description": "Last-mile delivery batch",
+          "amount": 44400
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 36108
+        }
+      ],
+      "exception_type": "MISSING_PO",
+      "exception_detail": "No PO number on the invoice, so it cannot be matched."
+    },
+    "resolution": {
+      "action": "request_info",
+      "approver": "Rahul Mehta",
+      "note": "No PO, no payment. Asked vendor to resend with PO number. This happens with this vendor often.",
+      "resolved_on": "2026-12-10",
+      "outcome": "awaiting_vendor"
+    }
+  },
+  {
+    "invoice": {
+      "invoice_id": "AP-1016",
+      "invoice_number": "BRL-2026-1344",
+      "vendor_id": "V003",
+      "vendor_name": "BlueRiver Logistics",
+      "invoice_date": "2026-12-09",
+      "po_number": null,
+      "po_amount": null,
+      "invoice_amount": 315060,
+      "currency": "INR",
+      "payment_terms": "Net 15",
+      "bank_last4": "1190",
+      "line_items": [
+        {
+          "description": "Last-mile delivery batch",
+          "amount": 63700
+        },
+        {
+          "description": "Warehouse handling charges",
+          "amount": 29500
+        },
+        {
+          "description": "Pune-Mumbai freight run",
+          "amount": 173800
+        },
+        {
+          "description": "GST @ 18%",
+          "amount": 48060
+        }
+      ],
+      "exception_type": "MISSING_PO",
+      "exception_detail": "No PO number on the invoice, so it cannot be matched."
+    },
+    "resolution": {
+      "action": "request_info",
+      "approver": "Rahul Mehta",
+      "note": "Vendor keeps omitting the PO number. Do not pay without it - requested PO reference from vendor.",
+      "resolved_on": "2026-12-12",
+      "outcome": "awaiting_vendor"
+    }
+  }
+]
