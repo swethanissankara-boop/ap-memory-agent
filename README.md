@@ -9,6 +9,8 @@ This agent **remembers every exception and exactly how humans resolved it**, usi
 a **Streamlit** landing + interactive workbench UI, and **[Band AI](https://www.band.ai/)** (`band-sdk`)
 so humans and peer agents can collaborate with `@AP Exception Agent` directly inside a Band Room.
 
+<img width="1127" height="611" alt="image" src="https://github.com/user-attachments/assets/6cf87968-9987-4385-9044-4430ec37c3ef" />
+
 ## How Hindsight memory is used (the core of the project)
 
 | Hindsight operation | Where | What for |
@@ -80,6 +82,7 @@ so humans and peer agents can collaborate with `@AP Exception Agent` directly in
      ```bash
      python band_agent.py
      ```
+<img width="1612" height="723" alt="image" src="https://github.com/user-attachments/assets/4a0db225-ce8b-47cb-b385-4ec88a89b9ea" />
 
 ## Demo script (about 3 minutes)
 1. Start on the **Landing Page**, walk through the 3-step loop briefly, and click **Launch Live Workbench →**.
@@ -90,6 +93,8 @@ so humans and peer agents can collaborate with `@AP Exception Agent` directly in
 6. Invoices **#7** and **#12** (Vertex): bank details changed. Holds payment and detects the repeat pattern.
 7. Invoice **#13** (Apex 4.8% over): exceeds the learned 3% limit, so it escalates.
 8. Show **Custom / Upload Invoice** (upload a `.json`/`.txt` or run a preset), then show the **Memory & Audit Log** scoreboard and **Ask the memory**.
+
+<img width="1915" height="901" alt="image" src="https://github.com/user-attachments/assets/44da4303-ef0f-4518-a192-59d0563cc84b" />
 
 ## Files
 - `agent.py` — decision logic, JSON validation, retries, fallback model, and code guardrails
@@ -106,3 +111,6 @@ so humans and peer agents can collaborate with `@AP Exception Agent` directly in
 - `tests/test_offline.py` — offline end-to-end tests (queue, custom upload, error resilience, Band adapter)
 
 Data is fully synthetic.
+
+## Conclusion
+Static rules and stateless prompts fail on real Accounts Payable exceptions because vendor habits, tolerance limits, and human corrections change over time. By combining Hindsight episodic memory (retain, recall, reflect, and first-class override corrections) with deterministic Python guardrails and real-time Band AI room collaboration, this agent turns repetitive manual escalations into auditable, precedent-backed decisions improving auto-resolution from 3/14 to 12/14 and decision accuracy from 5/14 to 14/14 while keeping strict fraud and safety locks in code.
